@@ -1,0 +1,26 @@
+# AERONAV workstation service — Python 3.12 (tested on Windows 11, CPU).
+# Install torch first from the PyTorch index (CPU build shown; for an NVIDIA GPU use the CUDA index):
+#   .venv/Scripts/python.exe -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt
+
+# Vision (M2, M3, M4)
+lightglue @ git+https://github.com/cvg/LightGlue.git
+timm==1.0.31
+faiss-cpu==1.16.0
+opencv-python==5.0.0.93
+numpy==2.5.2
+
+# Geodata (M1, M5)
+rasterio==1.5.2
+pyproj==3.8.0
+shapely==2.2.0
+requests==2.34.2
+
+# Web service
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+
+# Tests
+pytest==9.2.0
+httpx==0.28.1
